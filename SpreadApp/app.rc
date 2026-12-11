@@ -1,0 +1,5 @@
+LANGUAGE 0, 0
+// Манифест лежит под ID 101 и включается из кода (EnableVisualStyles в main.cpp),
+// чтобы не конфликтовать со стандартным манифестом MinGW.
+101 24 "app.manifest"
+2 ICON "app.ico"
